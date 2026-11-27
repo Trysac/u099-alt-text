@@ -1,7 +1,6 @@
 # alt-text
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-alt-text)](https://pypi.org/project/trysac-alt-text/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-alt-text)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u099-alt-text/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u099-alt-text/actions/workflows/ci.yml)
 
 Lint and generate image alt text following WCAG 2.2 and the WAI alt decision tree, with HTML scanning and a vision LLM port.
@@ -12,10 +11,12 @@ Images ship with missing alt attributes, filenames as alt text or captions start
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-alt-text
+pip install "git+https://github.com/Trysac/u099-alt-text"
 # or
-uv add trysac-alt-text
+uv add "git+https://github.com/Trysac/u099-alt-text"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
